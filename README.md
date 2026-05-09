@@ -16,4 +16,8 @@ Este proyecto es una plataforma diseñada para gestionar tickets de soporte téc
 El sistema integra un modelo de ML que analizará la descripción de cada ticket para predecir automáticamente su prioridad (Baja, Media, Alta), agilizando el flujo de trabajo del equipo técnico.
 
 ## Integrantes
-- [TU NOMBRE COMPLETO AQUÍ]
+- Jackson Morillo
+
+- Juan Esteban Serna
+- Jackson Morillo
+- Daniel Molina
